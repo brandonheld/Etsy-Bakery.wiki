@@ -12,8 +12,6 @@
 ### /search
 - Patch / 
     - Update to display matched results
-- Patch /notFound
-    - Update to display not found message and auto redirect back to langing page
 <br />
 
 ### /categories 
