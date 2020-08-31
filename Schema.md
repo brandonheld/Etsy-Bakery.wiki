@@ -16,6 +16,7 @@ column name | data type | details
 id | integer (serial) | not null, primary key
 productName | string | not null
 img | url | not null
+price | integer | not null
 rating | integer | 
 description | text | not null
 type | string | not null
