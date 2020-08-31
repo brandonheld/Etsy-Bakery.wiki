@@ -4,9 +4,10 @@
 column name | data type | details
 ------------|-----------|--------
 id | integer (serial) | not null, primary key
-name | string | not null
+userName | string | not null
 email | string | not null, indexed, unique
 passwordDigest | string | not null
+- has many reviews
 <br />
 
 ### Products
@@ -18,6 +19,8 @@ img | url | not null
 rating | integer | 
 description | text | not null
 type | string | not null
+reviewId | integer | foreign key references Reviews(id)   
+- has many reviews
 <br />
 
 ### Reviews (Bonus)
@@ -27,3 +30,4 @@ id | integer (serial) | not null, primary key
 userName | string  | not null, foreign key references Accounts(name)
 productId | integer | not null, foreign key references Products(id)
 review | text | not null
+- has many userName / Product
