@@ -19,7 +19,7 @@ img | url | not null
 price | integer | not null
 rating | integer | 
 description | text | not null
-categorie | string | not null
+category | string | not null
 reviewId | integer | foreign key references Reviews(id)   
 - has many reviews
 <br />
