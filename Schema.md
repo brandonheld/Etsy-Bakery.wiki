@@ -1,12 +1,12 @@
 # Schema 
 
-### Accounts
+### Users
 column name | data type | details
 ------------|-----------|--------
 id | integer (serial) | not null, primary key
 userName | string | not null
-email | string | not null, indexed, unique
-passwordDigest | string | not null
+email | string | not null, unique
+hashedPassword| string | not null
 - has many reviews
 <br />
 
